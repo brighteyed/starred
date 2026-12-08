@@ -511,7 +511,6 @@ $ starred --username yourname --repository awesome-stars --sort
 - [astrit/css.gg](https://github.com/astrit/css.gg) – 700+ Pure CSS, SVG & Figma UI Icons, 6000+ glyphs, patterns, colors and layouts.
 - [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) – React-based framework with performance, scalability, and security built in.
 - [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) – The Free Software Media System - Official Web Client
-- [joeferner/redis-commander](https://github.com/joeferner/redis-commander) – Redis management tool written in node.js
 - [BretFisher/node-docker-good-defaults](https://github.com/BretFisher/node-docker-good-defaults) – sample node app for Docker examples
 - [nas5w/typeofnan-javascript-quizzes](https://github.com/nas5w/typeofnan-javascript-quizzes) – JavaScript quiz questions and explanations!
 - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) – Coding articles to level up your development skills
@@ -762,6 +761,7 @@ $ starred --username yourname --repository awesome-stars --sort
 - [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) – JavaScript API for Chrome and Firefox
 - [microsoft/playwright](https://github.com/microsoft/playwright) – Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 - [caprover/caprover](https://github.com/caprover/caprover) – Scalable PaaS (automated Docker+nginx) - aka Heroku on Steroids
+- [joeferner/redis-commander](https://github.com/joeferner/redis-commander) – Redis management tool written in node.js
 - [nathankellenicki/node-poweredup](https://github.com/nathankellenicki/node-poweredup) – A Javascript module to interface with LEGO Powered Up components.
 
 ## Zig 
