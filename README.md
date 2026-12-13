@@ -685,6 +685,7 @@ $ starred --username yourname --repository awesome-stars --sort
 
 ## Rust 
 
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) – The open source coding agent.
 - [cjpais/Handy](https://github.com/cjpais/Handy) – A free, open source, and extensible speech-to-text application that works completely offline.
 - [Y2Z/monolith](https://github.com/Y2Z/monolith) – ⬛️ GUI/CLI tool and library for saving complete web pages as a single HTML file
 - [wezterm/wezterm](https://github.com/wezterm/wezterm) – A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
@@ -729,7 +730,6 @@ $ starred --username yourname --repository awesome-stars --sort
 ## TypeScript 
 
 - [DenisSergeevitch/pole-chudes-2](https://github.com/DenisSergeevitch/pole-chudes-2) – Поле Чудес 2 (1993) — faithful TypeScript browser port of the DOS classic. Zero binaries: sprites are editable WebP, every asset rebuilds the original byte-for-byte.
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) – The open source coding agent.
 - [RAIT-09/obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) – Bring AI agents into Obsidian via Agent Client Protocol (ACP), such as Claude Code, Codex and Gemini CLI.
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) – Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [kysely-org/kysely](https://github.com/kysely-org/kysely) – A type-safe TypeScript SQL query builder
