@@ -69,6 +69,7 @@ $ starred --username yourname --repository awesome-stars --sort
 
 ## C 
 
+- [BasilSkyWalk/echopod](https://github.com/BasilSkyWalk/echopod) – Replacement firmware for the Snowsky Echo Mini 8 GB music player: Cover Flow, a library built on the player, favorites, playlists, Up Next and a browser theme editor
 - [Quixotic7/ChoralRootFM1](https://github.com/Quixotic7/ChoralRootFM1) – Telepathic chord machine for the MVave FM-1
 - [hugelton/Felucca](https://github.com/hugelton/Felucca) – Custom firmware for M-VAVE FM-1 (v1 Legacy — Successor: Fune)
 - [artyomsoft/pico-nu-pogodi](https://github.com/artyomsoft/pico-nu-pogodi) – Emulator of the Soviet hand held game "Nu, pogodi!" for Raspberry Pi Pico
@@ -680,6 +681,7 @@ $ starred --username yourname --repository awesome-stars --sort
 
 ## Rust 
 
+- [anomalyco/rune](https://github.com/anomalyco/rune) – Rune: Native UI framework
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) – The open source coding agent.
 - [cjpais/Handy](https://github.com/cjpais/Handy) – A free, open source, and extensible speech-to-text application that works completely offline.
 - [Y2Z/monolith](https://github.com/Y2Z/monolith) – ⬛️ GUI/CLI tool and library for saving complete web pages as a single HTML file
