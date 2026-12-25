@@ -424,6 +424,7 @@ $ starred --username yourname --repository awesome-stars --sort
 - [stretchr/testify](https://github.com/stretchr/testify) – A toolkit with common assertions and mocks that plays nicely with the standard library
 - [jessevdk/go-flags](https://github.com/jessevdk/go-flags) – go command line option parser
 - [VKCOM/joy4](https://github.com/VKCOM/joy4) – Golang audio/video library and streaming server
+- [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) – Network-wide ads & trackers blocking DNS server
 - [hibiken/asynq](https://github.com/hibiken/asynq) – Simple, reliable, and efficient distributed task queue in Go
 - [markbates/grift](https://github.com/markbates/grift) – Go based task runner
 - [go-task/task](https://github.com/go-task/task) – A fast, cross-platform build tool inspired by Make, designed for modern workflows.
@@ -727,6 +728,8 @@ $ starred --username yourname --repository awesome-stars --sort
 
 ## TypeScript 
 
+- [microsoft/pxt-microbit](https://github.com/microsoft/pxt-microbit) – A Blocks / JavaScript code editor for the micro:bit built on Microsoft MakeCode
+- [microsoft/pxt](https://github.com/microsoft/pxt) – Microsoft MakeCode (PXT - Programming eXperience Toolkit)
 - [DenisSergeevitch/pole-chudes-2](https://github.com/DenisSergeevitch/pole-chudes-2) – Поле Чудес 2 (1993) — faithful TypeScript browser port of the DOS classic. Zero binaries: sprites are editable WebP, every asset rebuilds the original byte-for-byte.
 - [RAIT-09/obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) – Bring AI agents into Obsidian via Agent Client Protocol (ACP), such as Claude Code, Codex and Gemini CLI.
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) – Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
@@ -746,7 +749,6 @@ $ starred --username yourname --repository awesome-stars --sort
 - [pawelmalak/flame](https://github.com/pawelmalak/flame) – Flame is self-hosted startpage for your server. Easily manage your apps and bookmarks with built-in editors.
 - [material-components/material-components-web](https://github.com/material-components/material-components-web) – Modular and customizable Material Design UI components for the web
 - [banga/git-split-diffs](https://github.com/banga/git-split-diffs) – Syntax highlighted side-by-side diffs in your terminal
-- [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) – Network-wide ads & trackers blocking DNS server
 - [bitwarden/cli](https://github.com/bitwarden/cli) – The command line vault (Windows, macOS, & Linux).
 - [bitwarden/clients](https://github.com/bitwarden/clients) – Bitwarden client apps (web, browser extension, desktop, and cli).
 - [bitwarden/desktop](https://github.com/bitwarden/desktop) – The desktop vault (Windows, macOS, & Linux).
