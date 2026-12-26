@@ -373,7 +373,7 @@ $ starred --username yourname --repository awesome-stars --sort
 - [golang-migrate/migrate](https://github.com/golang-migrate/migrate) – Database migrations. CLI and Golang library.
 - [gomodule/redigo](https://github.com/gomodule/redigo) – Go client for Redis
 - [disintegration/imaging](https://github.com/disintegration/imaging) – Imaging is a simple image processing package for Go
-- [google/go-github](https://github.com/google/go-github) – Go library for accessing the GitHub v3 API
+- [google/go-github](https://github.com/google/go-github) – ARCHIVED: Go library for accessing the GitHub v3 API
 - [umputun/docker-logger](https://github.com/umputun/docker-logger) – Logs collector for docker
 - [restic/restic](https://github.com/restic/restic) – Fast, secure, efficient backup program
 - [imroc/req](https://github.com/imroc/req) – Simple Go HTTP client with Black Magic
